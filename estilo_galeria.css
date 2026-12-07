@@ -1,0 +1,51 @@
+body{
+    font-family: Tahoma;
+    margin: 0;
+    text-align: center;
+}
+
+
+header{
+    background-color: cornflowerblue;
+    padding: 20px;
+}
+
+
+.menu{
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+}
+
+
+.menu a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+
+.menu a:hover{
+    color: black;
+}
+
+
+.galeria{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    width: 70%;
+    margin: auto;
+    margin-top: 20px;
+}
+
+
+.item{
+    border: 2px solid gray;
+    padding: 15px;
+}
+
+
+.item img{
+    width: 100%;
+}
